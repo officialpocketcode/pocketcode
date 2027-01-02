@@ -1,3 +1,4 @@
+
 /**
  * Pocketcode Website Configuration & Interactive Logic
  * --------------------------------------------------------------------------
@@ -18,7 +19,7 @@ const POCKETCODE_CONFIG = {
   googleSheetViewUrl: "https://docs.google.com/spreadsheets/d/DUMMY-SHEET-ID/edit",
 
   googleFormEmbedUrl: "",
-  googleSheetEndpoint: "https://script.google.com/macros/s/AKfycbxU-wi326LEj85-MOeZMk4XVWy_Ry_lmw8hSuMXSrV_Jxt3kFva-gUPbJeRoIn9D7Q/exec"
+  googleSheetEndpoint: "https://script.google.com/macros/s/AKfycbzWhQ7XCx-reW97G-iZNIZiXAsF-LbLgw8eNnNQLWmud2zD_Yf55jS7GoegRvhPgtkK/exec"
 };
 
 
