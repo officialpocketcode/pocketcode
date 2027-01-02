@@ -1,4 +1,3 @@
-
 /**
  * Pocketcode Website Configuration & Interactive Logic
  * --------------------------------------------------------------------------
@@ -767,14 +766,28 @@ function setupQueryForm() {
 
       if (endpoint) {
 
-        await fetch(endpoint, {
+        // No "no-cors" here: we need to read the reply from Apps Script
+        const response = await fetch(endpoint, {
           method: "POST",
-          mode: "no-cors",
           headers: {
             "Content-Type": "text/plain;charset=utf-8"
           },
           body: JSON.stringify(payload)
         });
+
+        const result = await response.json();
+
+        if (!result.success) {
+          console.error("Form submission failed:", result);
+
+          showFormStatus(
+            statusEl,
+            "error",
+            `Your request was not submitted: ${result.error || "Unknown error"}`
+          );
+
+          return;
+        }
 
         showFormStatus(
           statusEl,
@@ -806,7 +819,7 @@ function setupQueryForm() {
       showFormStatus(
         statusEl,
         "error",
-        "Could not reach the Google Sheet endpoint. Please try again or reach us directly on WhatsApp or email."
+        "Could not confirm your submission. Please try again or reach us directly on WhatsApp or email."
       );
 
     } finally {
