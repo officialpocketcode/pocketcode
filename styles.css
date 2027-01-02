@@ -1941,3 +1941,20 @@ code {
 .team-stars { color: var(--color-accent); font-size: 1.15rem; letter-spacing: 2px; margin: 0.6rem 0; }
 .team-tasks { color: var(--color-ink-secondary); }
 .team-sample { display: inline-block; border: 1px dashed var(--color-border-strong); border-radius: var(--radius-pill); padding: 0.1rem 0.6rem; font-size: 0.75rem; color: var(--color-ink-muted); }
+.captcha-group {
+  margin: 20px 0;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.g-recaptcha {
+  max-width: 100%;
+}
+
+@media (max-width: 400px) {
+  .captcha-group {
+    transform: scale(0.88);
+    transform-origin: left center;
+  }
+}
