@@ -18,6 +18,7 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -891,7 +892,15 @@
                   role="status"
                   aria-live="polite"
                   hidden
-                ></div>
+                >
+              </div>
+              <!-- Google reCAPTCHA v2 -->
+              <div class="form-group captcha-group">
+                <div
+                  class="g-recaptcha"
+                  data-sitekey="6LfhVlUuAAAAABsjDp6p_d0m5RwayYvlkjibytyO">
+                </div>
+              </div>
 
                 <div class="form-submit-row">
                   <button
